@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Ghibli</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3e9; /* Cor de fundo inspirada */
+            color: #333;
+            padding-top: 6rem; /* Adiciona espaço para o menu fixo */
+        }
+        .bg-ghibli-green {
+            background-color: #6a994e;
+        }
+        .text-ghibli-gold {
+            color: #d4a373;
+        }
+        .card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-ghibli-green">
+
+    <!-- Menu de navegação Fixo e Moderno -->
+    <nav class="fixed top-0 left-0 right-0 z-50 p-4 bg-white/70 backdrop-blur-sm shadow-md">
+        <div class="container mx-auto flex justify-center">
+            <ul class="flex space-x-4 md:space-x-8 text-ghibli-green text-sm md:text-base font-bold">
+                <li><a href="#fundadores" class="hover:text-ghibli-gold transition-colors duration-300">Fundadores</a></li>
+                <li><a href="#chihiro" class="hover:text-ghibli-gold transition-colors duration-300">A Viagem de Chihiro</a></li>
+                <li><a href="#totoro" class="hover:text-ghibli-gold transition-colors duration-300">Meu Amigo Totoro</a></li>
+                <li><a href="#mononoke" class="hover:text-ghibli-gold transition-colors duration-300">Princesa Mononoke</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <header id="inicio" class="text-center py-12 bg-white rounded-b-3xl">
+        <h1 class="text-5xl font-bold text-ghibli-green drop-shadow-lg">Studio Ghibli</h1>
+        <p class="mt-4 text-xl text-gray-600">Onde a magia do cinema ganha vida.</p>
+    </header>
+
+    <main class="container mx-auto p-8 md:p-16">
+        <!-- Seção dos Fundadores -->
+        <section id="fundadores" class="mb-16 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Os Fundadores</h2>
+            <p class="text-white md:text-lg max-w-2xl mx-auto">
+                O Studio Ghibli foi fundado por um grupo de visionários que compartilhavam a paixão pela animação e pela arte de contar histórias. Conheça as mentes por trás deste universo encantador.
+            </p>
+        </section>
+
+        <section class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Card para Hayao Miyazaki -->
+            <div class="bg-white rounded-2xl p-6 flex flex-col items-center text-center card">
+                <!-- COLOQUE A IMAGEM DO HAYAO MIYAZAKI AQUI -->
+                <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8EQvFyqm_UnizeBWAwk9S6Pastqm7olKRXTHV3_g8XFCUYZ1yL1BBaaxDLeiMKuLlAN6LSjtAThjqgqb-B39qHi9aKkskoen0emwZI6M" alt="Hayao Miyazaki" class="rounded-full w-36 h-36 mb-4 object-cover border-4 border-ghibli-green">
+                <h3 class="text-2xl font-bold text-ghibli-green">Hayao Miyazaki</h3>
+                <p class="text-sm text-gray-500 mb-2">Animador e Cineasta Japonês</p>
+                <p class="text-gray-700">Co-fundador do Studio Ghibli, é um dos mais aclamados diretores de cinema de animação do mundo, conhecido por obras como "A Viagem de Chihiro" e "Meu Amigo Totoro".</p>
+            </div>
+
+            <!-- Card para Toshio Suzuki -->
+            <div class="bg-white rounded-2xl p-6 flex flex-col items-center text-center card">
+                <!-- COLOQUE A IMAGEM DO TOSHIO SUZUKI AQUI -->
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGtOKReiolhQ-eMEoCyIp1lHp5J9l-3kmWrI9t8-t7PFSsCwmBwCiqfycsrLKITY1HTEp0424VvcBYR3fNT9e48tTqd_LcobyCXoOav0E" alt="Toshio Suzuki" class="rounded-full w-36 h-36 mb-4 object-cover border-4 border-ghibli-green">
+                <h3 class="text-2xl font-bold text-ghibli-green">Toshio Suzuki</h3>
+                <p class="text-sm text-gray-500 mb-2">Produtor Cinematográfico e Animador</p>
+                <p class="text-gray-700">Produtor de longa data de Miyazaki e Takahata. Ele foi fundamental no desenvolvimento e sucesso do estúdio, gerenciando as produções e a distribuição dos filmes.</p>
+            </div>
+
+            <!-- Card para Isao Takahata -->
+            <div class="bg-white rounded-2xl p-6 flex flex-col items-center text-center card">
+                <!-- COLOQUE A IMAGEM DO ISAO TAKAHATA AQUI -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtd0l32e0N69D4oRgB4l_4fR10CPAQjPe_-OX6QBULP98WYqEpWQHETaYru8LU1d5y16tVBPTD6F3Bxeed6Z-pQWiGhOY7QFlwvtyu8WI" alt="Isao Takahata" class="rounded-full w-36 h-36 mb-4 object-cover border-4 border-ghibli-green">
+                <h3 class="text-2xl font-bold text-ghibli-green">Isao Takahata</h3>
+                <p class="text-sm text-gray-500 mb-2">Diretor Japonês</p>
+                <p class="text-gray-700">Co-fundador e diretor aclamado por filmes como "O Túmulo dos Vagalumes" e "O Conto da Princesa Kaguya", Takahata era conhecido por seu estilo de animação único e profundo.</p>
+            </div>
+
+            <!-- Card para Yasuyoshi Tokuma -->
+            <div class="bg-white rounded-2xl p-6 flex flex-col items-center text-center card">
+                <!-- COLOQUE A IMAGEM DO YASUYOSHI TOKUMA AQUI -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxuqkzmsuQVVol8GCe4Cup3aaWxM3VZjdsQbcmHU48TjpbBOs6cY7moSfzDhXTGdxNRlG_sA" alt="Yasuyoshi Tokuma" class="rounded-full w-36 h-36 mb-4 object-cover border-4 border-ghibli-green">
+                <h3 class="text-2xl font-bold text-ghibli-green">Yasuyoshi Tokuma</h3>
+                <p class="text-sm text-gray-500 mb-2">Produtor Cinematográfico</p>
+                <p class="text-gray-700">Presidente da Tokuma Shoten, a editora que financiou o Studio Ghibli. Seu apoio foi crucial para a criação do estúdio e sua permanência como uma produtora independente.</p>
+            </div>
+
+        </section>
+
+        <!-- Seção de A Viagem de Chihiro -->
+        <section id="chihiro" class="mt-20 py-12 px-6 rounded-3xl bg-white text-center md:text-left">
+            <h2 class="text-4xl font-bold text-ghibli-green mb-6">A Viagem de Chihiro</h2>
+            <div class="md:flex md:items-center md:space-x-8">
+                <div class="w-full md:w-1/3 mb-6 md:mb-0">
+                    <img src="https://br.web.img3.acsta.net/pictures/210/527/21052756_20131024195513383.jpg" alt="A Viagem de Chihiro" class="rounded-xl w-full object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-gray-700 text-lg">
+                        Dirigido por Hayao Miyazaki, este filme é uma obra-prima de fantasia que segue a jovem Chihiro, que se perde em um mundo de espíritos. Para salvar seus pais, que foram transformados em porcos, ela deve trabalhar em uma casa de banhos para deuses e espíritos.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Meu Amigo Totoro -->
+        <section id="totoro" class="mt-8 py-12 px-6 rounded-3xl bg-white text-center md:text-left">
+            <h2 class="text-4xl font-bold text-ghibli-green mb-6">Meu Amigo Totoro</h2>
+            <div class="md:flex md:flex-row-reverse md:items-center md:space-x-8 md:space-x-reverse">
+                <div class="w-full md:w-1/3 mb-6 md:mb-0">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/d/d0/Tonari_no_Totoro_p%C3%B4ster.png" alt="Meu Amigo Totoro" class="rounded-xl w-full object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-gray-700 text-lg">
+                        Um clássico atemporal que acompanha as irmãs Satsuki e Mei, que se mudam para o campo e descobrem criaturas mágicas, incluindo o adorável Totoro. O filme celebra a inocência e a beleza da natureza.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Princesa Mononoke -->
+        <section id="mononoke" class="mt-8 py-12 px-6 rounded-3xl bg-white text-center md:text-left">
+            <h2 class="text-4xl font-bold text-ghibli-green mb-6">Princesa Mononoke</h2>
+            <div class="md:flex md:items-center md:space-x-8">
+                <div class="w-full md:w-1/3 mb-6 md:mb-0">
+                    <img src="https://m.media-amazon.com/images/I/81jSJRqb9IL.jpg" alt="Princesa Mononoke" class="rounded-xl w-full object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-gray-700 text-lg">
+                        Uma saga épica de fantasia sobre a luta entre os deuses da floresta e os humanos que consomem seus recursos. O filme explora temas complexos como a guerra, a natureza e a coexistência.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-8 text-white">
+        <p>&copy; 2024 Studio Ghibli Fan Page</p>
+        <a href="#inicio" class="text-ghibli-gold hover:underline mt-2 inline-block">Voltar ao Topo</a>
+    </footer>
+
+</body>
+</html>
